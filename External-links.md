@@ -1,6 +1,5 @@
 Welcome to the HashtagAggregatorTwitterService wiki!
 
-## External links for the resoure.
 
 ### HowTo:
 
